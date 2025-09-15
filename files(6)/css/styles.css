@@ -1,0 +1,10 @@
+body {
+    background: #f8f9fa;
+}
+.container {
+    margin-top: 30px;
+}
+.img-thumbnail {
+    max-width: 100%;
+    height: auto;
+}
